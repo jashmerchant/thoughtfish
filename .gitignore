@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+
+.env
+.venv/
+venv/
+
+games/
+transcript.json
+parsed_game.json
+review_input.json
+review_prompt.md
+report.md
+
+# Generated sample artifacts
+examples/**/parsed_game.json
+examples/**/review_input.json
+examples/**/review_prompt.md

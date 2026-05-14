@@ -1,0 +1,12 @@
+[Event "Sample"]
+[Site "Chess.com"]
+[Date "2026.05.14"]
+[White "sample_white"]
+[Black "ja-sh"]
+[Result "0-1"]
+[ECO "B06"]
+
+1. e4 {[%clk 0:10:00]} 1... g6 {[%clk 0:10:00]} 2. d4 {[%clk 0:09:55]}
+2... Bg7 {[%clk 0:09:58]} 3. Nc3 $6 {[%clk 0:09:40][%c_effect c3;square;c3;type;Inaccuracy;persistent;true]}
+3... d6 {[%clk 0:09:50]} 4. Be3 {[%clk 0:09:20]} 4... Nf6 $1 {[%clk 0:09:42][%c_effect f6;square;f6;type;GreatFind;persistent;true]}
+5. Qd2 $2 {[%clk 0:09:00][%c_effect d2;square;d2;type;Mistake;persistent;true]} 5... O-O {[%clk 0:09:35]} 0-1
